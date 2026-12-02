@@ -1,0 +1,11 @@
+{
+  "slug": "two-bit-branch-predictor",
+  "title": "Two-Bit Branch Predictor",
+  "columns": [
+    "Word PC",
+    "Outcome",
+    "New state",
+    "Next prediction"
+  ],
+  "sampleCount": 4
+}
